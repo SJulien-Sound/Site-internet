@@ -47,3 +47,105 @@ audio {
   width: 100%;
   margin-top: 10px;
 }
+/* =========================
+   STYLE SOBRE & ARTISTIQUE GRIS
+========================= */
+
+/* Corps de page */
+body {
+  font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  margin: 40px;
+  background-color: #2b2b2b;      /* gris foncé */
+  color: #f0f0f0;                 /* texte clair */
+  line-height: 1.6;
+}
+
+/* En-tête */
+header {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+h1 {
+  font-weight: 300;
+  font-size: 36px;
+  margin-bottom: 5px;
+}
+
+.subtitle {
+  font-weight: 200;
+  font-size: 18px;
+  color: #cccccc;
+}
+
+/* Navigation simple */
+nav a {
+  margin: 0 15px;
+  text-decoration: none;
+  color: #cccccc;
+  font-weight: 300;
+}
+
+nav a:hover {
+  text-decoration: underline;
+  color: #ffffff;
+}
+
+/* Sections */
+main {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+main section {
+  margin-bottom: 50px;
+  padding: 20px;
+  background-color: #3a3a3a;       /* gris intermédiaire pour les sections */
+  border-left: 3px solid #555;     /* petite ligne artistique discrète */
+  border-radius: 5px;
+}
+
+/* Titres de section */
+h2 {
+  font-weight: 300;
+  font-size: 24px;
+  margin-bottom: 10px;
+  color: #e0e0e0;
+}
+
+/* Paragraphes */
+p {
+  font-weight: 200;
+  color: #dddddd;
+}
+
+/* Lecteur audio */
+audio {
+  width: 100%;
+  margin-top: 10px;
+  outline: none;
+}
+
+/* Galerie d'images */
+img {
+  max-width: 100%;
+  margin-top: 10px;
+  display: block;
+  border-radius: 4px;
+}
+
+/* Intro texte */
+.intro {
+  text-align: center;
+  font-weight: 200;
+  font-size: 18px;
+  margin-bottom: 40px;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  color: #aaa;
+  font-size: 14px;
+  margin-top: 60px;
+}
